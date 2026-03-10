@@ -1,0 +1,8 @@
+node_modules/
+dist/
+target/
+.next/
+.env.local
+.DS_Store
+*.swp
+*.swo

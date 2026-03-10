@@ -1,0 +1,22 @@
+[package]
+name = "rifted_token"
+version = "0.1.0"
+description = "RiftedAI Token - SPL Token with controlled minting for the inference protocol"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "rifted_token"
+
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+idl-build = []
+init-if-needed = ["anchor-lang/init-if-needed"]
+
+[dependencies]
+anchor-lang = "0.29.0"
+anchor-spl = { version = "0.29.0", features = ["metadata"] }

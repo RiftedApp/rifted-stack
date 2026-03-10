@@ -1,0 +1,18 @@
+[features]
+seeds = false
+skip-lint = false
+
+[programs.localnet]
+rifted_contest = "35UXUBPvYUG5zqnMRfnGduD5WBnQ6qWadW7m3gaaKSD1"
+rifted_token = "5kCioito1CpAxEuqaMAQsyrZ1gt5tQQ8qnKzG3V816gb"
+
+[programs.devnet]
+rifted_contest = "35UXUBPvYUG5zqnMRfnGduD5WBnQ6qWadW7m3gaaKSD1"
+rifted_token = "5kCioito1CpAxEuqaMAQsyrZ1gt5tQQ8qnKzG3V816gb"
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "npm run test:workspace"
