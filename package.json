@@ -1,0 +1,14 @@
+{
+  "name": "rifted-stack",
+  "private": true,
+  "license": "MIT",
+  "workspaces": [
+    "sdk",
+    "rift-agent-kit"
+  ],
+  "scripts": {
+    "build": "npm run build -w sdk && npm run build -w rift-agent-kit",
+    "typecheck": "npm run typecheck -w sdk && npm run typecheck -w rift-agent-kit",
+    "test:workspace": "cargo test -p rifted_contest --lib && cargo test -p rifted_token --lib"
+  }
+}
